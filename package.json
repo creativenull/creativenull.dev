@@ -15,22 +15,22 @@
     "@nuxt/content": "^3.17.0",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
-    "@takumi-rs/core": "^2.22.1",
+    "@takumi-rs/core": "^2.23.2",
     "nuxt": "^4.7.1",
-    "nuxt-og-image": "^7.3.1",
+    "nuxt-og-image": "^7.4.1",
     "nuxt-security": "^2.7.0",
     "sitemap": "^10.0.0"
   },
   "devDependencies": {
     "@iconify-json/bi": "^1.2.7",
     "@iconify-json/logos": "^1.2.21",
-    "@iconify-json/simple-icons": "^1.2.105",
-    "@unocss/nuxt": "^66.13.1",
-    "prettier": "^3.10.2",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@unocss/nuxt": "^66.14.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-mdc": "^0.2.1",
     "typescript": "^7.0.2",
-    "unocss": "^66.13.1",
-    "vue-tsc": "^3.4.0"
+    "unocss": "^66.14.0",
+    "vue-tsc": "^3.4.2"
   },
   "engines": {
     "node": ">=22.x"
@@ -55,9 +55,9 @@
   "overrides": {
     "@rollup/plugin-terser": "1.0.0",
     "katex": ">=0.19.1",
-    "minimatch": ">=11.0.10",
-    "zod": ">=4.6.7",
-    "tar": ">=8.0.0",
-    "ws": ">=8.23.0"
+    "minimatch": ">=11.0.13",
+    "tar": ">=8.1.9",
+    "ws": ">=8.23.3",
+    "zod": ">=4.6.7"
   }
 }
