@@ -12,7 +12,7 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
     "@takumi-rs/core": "^2.23.2",
@@ -25,12 +25,12 @@
     "@iconify-json/bi": "^1.2.7",
     "@iconify-json/logos": "^1.2.21",
     "@iconify-json/simple-icons": "^1.2.107",
-    "@unocss/nuxt": "^66.14.0",
+    "@unocss/nuxt": "^66.15.0",
     "prettier": "^3.10.3",
     "prettier-plugin-mdc": "^0.2.1",
-    "typescript": "^7.0.2",
-    "unocss": "^66.14.0",
-    "vue-tsc": "^3.4.2"
+    "typescript": "^7.1.2",
+    "unocss": "^66.15.0",
+    "vue-tsc": "^3.4.4"
   },
   "engines": {
     "node": ">=22.x"
@@ -55,9 +55,9 @@
   "overrides": {
     "@rollup/plugin-terser": "1.0.0",
     "katex": ">=0.19.1",
-    "minimatch": ">=11.0.13",
-    "tar": ">=8.1.9",
-    "ws": ">=8.23.3",
+    "minimatch": ">=11.0.22",
+    "tar": ">=8.2.0",
+    "ws": ">=8.23.4",
     "zod": ">=4.6.7"
   }
 }
